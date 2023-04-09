@@ -1,0 +1,1 @@
+List of tools and technologies used in the project, categorized by purpose (e.g., design, development, testing)
